@@ -9,8 +9,8 @@
 
 > *A modern, feature-rich job recruitment platform built with React, Node.js, and MongoDB. Connect talented professionals with innovative companies through an intuitive and powerful interface.*
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-blue?style=for-the-badge&logo=vercel)](https://job-portal-client-zeta-navy.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-View%20Source-black?style=for-the-badge&logo=github)](https://github.com/yourusername/JobPortal)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-blue?style=for-the-badge&logo=vercel)](https://job-portal-client-one-murex.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-View%20Source-black?style=for-the-badge&logo=github)](https://github.com/GithubRohitSharma/jobPortal)
 
 ## 📋 Table of Contents
 
